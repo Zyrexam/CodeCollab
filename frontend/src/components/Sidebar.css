@@ -1,0 +1,156 @@
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--bg-base);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-left: 1px solid var(--border);
+}
+
+.sidebar__section {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidebar__section--activity {
+  flex: 1;
+  overflow-y: auto;
+  border-bottom: none;
+}
+
+.sidebar__label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.sidebar__member {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.sidebar__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #1e1e3a;
+  border: 1px solid #2a2a4a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--syntax-kw);
+  flex-shrink: 0;
+  font-family: var(--font-ui);
+}
+
+.sidebar__member-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.sidebar__host-badge {
+  font-size: 10px;
+  color: var(--text-dim);
+  margin-left: auto;
+  font-weight: 500;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.sidebar__online-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+}
+
+.sidebar__invite {
+  width: 100%;
+  background: transparent;
+  border: 1px dashed #2e2e3a;
+  border-radius: var(--radius-md);
+  padding: 8px;
+  font-size: 14px;
+  color: var(--text-dim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: var(--font-ui);
+  font-weight: 500;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.sidebar__invite i {
+  font-size: 14px;
+}
+
+.sidebar__invite:hover {
+  border-color: var(--accent);
+  color: var(--syntax-kw);
+}
+
+.sidebar__activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.sidebar__activity-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+.sidebar__activity-text {
+  font-size: 12px;
+  font-weight: Semibold;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.sidebar__activity-time {
+  font-size: 11px;
+  font-weight: Semibold;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 900px) {
+  .sidebar { width: 200px; }
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    overflow-y: auto;
+    border-left: none;
+    border-top: 1px solid var(--border);
+    flex-direction: row;
+  }
+
+  .sidebar__section {
+    flex: 1;
+    border-bottom: none;
+    border-right: 1px solid var(--border);
+  }
+
+  .sidebar__section--activity {
+    flex: 1;
+  }
+}

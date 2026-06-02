@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg-base: #0d0d10;
+  --bg-surface: #111118;
+  --bg-input: #0d0d10;
+  --border: #1e1e26;
+  --border-hover: #2a2a38;
+  --text-primary: #e8e8ec;
+  --text-muted: #6b6b7e;
+  --text-dim: #3a3a4a;
+  --accent: #4f46e5;
+  --accent-dark: #4338ca;
+  --green: #22c55e;
+  --red: #ef4444;
+  --overlay-bg: rgba(0,0,0,0.6);
+  --modal-bg: #111118;
+  --modal-border: #1e1e26;
+  --syntax-kw: #818cf8;
+  --syntax-str: #34d399;
+  --syntax-fn: #f59e0b;
+  --syntax-cm: #4b4b64;
+
+  --font-ui: 'DM Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 5px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-ui);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: var(--font-ui);
+  cursor: pointer;
+}
+
+input, select {
+  font-family: var(--font-ui);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
